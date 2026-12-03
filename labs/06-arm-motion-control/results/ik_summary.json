@@ -1,0 +1,16 @@
+{
+  "max_reach": 0.5115276037736518,
+  "far_target": [
+    0.9138331245283822,
+    0.0,
+    0.25
+  ],
+  "default_max_error_m": 0.0028184196909303736,
+  "default_mean_error_m": 0.0011405873796583536,
+  "default_mean_iters": 570.5625,
+  "default_not_converged": 2,
+  "default_limit_violation": 1.648764872453162,
+  "default_violation_points": 13,
+  "max_cond_pos": 7.789913084375999,
+  "min_sigma_pos": 0.047574349196664985
+}

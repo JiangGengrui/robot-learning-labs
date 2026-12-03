@@ -1,0 +1,35 @@
+{
+  "model": "logs\\so100_tracking\\so100_tracking_3\\model_400",
+  "targets": 10,
+  "seed": 2026,
+  "threshold_m": 0.03,
+  "ctrl_steps": 100,
+  "duration_s": 10.0,
+  "pid": {
+    "gains": {
+      "Kp": 150.0,
+      "Ki": 0.0,
+      "Kd": 0.01,
+      "integral_limit": 20.0
+    },
+    "mean_err_mm": 4.410912848567698,
+    "median_err_mm": 3.9127584830819737,
+    "final_err_mean_mm": 0.48574293309523203,
+    "final_err_median_mm": 0.10429379454330864,
+    "success_rate": 1.0,
+    "compute_us": 9.003467998645647
+  },
+  "ppo": {
+    "mean_err_mm": 22.723928472795627,
+    "median_err_mm": 22.622847312327245,
+    "final_err_mean_mm": 17.889931280075686,
+    "final_err_median_mm": 17.28728058214114,
+    "success_rate": 0.9,
+    "compute_us": 169.47080000318238
+  },
+  "baseline": {
+    "mean_err_mm": 135.40308118524663,
+    "final_err_mean_mm": 135.10613404379404,
+    "success_rate": 0.0
+  }
+}

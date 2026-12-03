@@ -1,0 +1,3 @@
+target_x,clip_to_range,final_error_m,iters,max_qdot,limit_violation_rad,worst_joint
+0.9138331245283822,False,0.6561489122129964,2000,2.0,0.6374171123757224,Wrist_Pitch
+0.9138331245283822,True,0.5878962639071725,2000,2.0,0.0,Rotation

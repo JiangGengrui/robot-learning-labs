@@ -1,0 +1,20 @@
+{
+  "num_points": 101,
+  "endpoint_error_start": 0.0,
+  "endpoint_error_end": 0.0,
+  "start_speed": 0.0,
+  "end_speed": 0.0,
+  "start_accel": 0.0,
+  "end_accel": 0.0,
+  "peak_speed": 0.9375,
+  "peak_accel": 2.886660000000006,
+  "peak_speed_at_s": 0.5,
+  "peak_accel_at_s": 0.79,
+  "max_speed_diff": 0.0004925300000013788,
+  "max_accel_diff": 0.14479500000330603,
+  "analytic_peak_speed_factor": 1.875,
+  "analytic_peak_accel_factor": 5.7735,
+  "T_example": 0.4,
+  "peak_speed_T": 2.34375,
+  "peak_accel_T": 18.041625000000035
+}

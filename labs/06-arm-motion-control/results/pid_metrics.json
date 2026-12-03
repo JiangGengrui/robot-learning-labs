@@ -1,0 +1,175 @@
+{
+  "metrics": {
+    "默认 Kp=150": {
+      "steps": 6400,
+      "duration_s": 12.800000000000944,
+      "rms_err": 0.005958804270488885,
+      "rms_err_deg": 0.3414143356435445,
+      "max_err": 0.03661744781279208,
+      "final_err": 0.00015992449809350436,
+      "lag_ms": 2.8,
+      "lag_ms_per_joint": [
+        2.0,
+        4.0,
+        4.0,
+        4.0,
+        0.0
+      ],
+      "ctrl_chatter": 0.5865662047983611,
+      "saturation_pct": 0.0,
+      "ee_rms_error": 0.0031344100408356303,
+      "ee_rms_error_mm": 3.1344100408356304,
+      "ee_max_error_mm": 9.619584275396038,
+      "unstable": false,
+      "wall_time_s": 0.2535046999996666
+    },
+    "Kp=50": {
+      "steps": 6400,
+      "duration_s": 12.800000000000944,
+      "rms_err": 0.054044363723825366,
+      "rms_err_deg": 3.0965139478451227,
+      "max_err": 0.26594978482137965,
+      "final_err": 0.0697709751480922,
+      "lag_ms": 6.4,
+      "lag_ms_per_joint": [
+        12.0,
+        8.0,
+        6.0,
+        6.0,
+        0.0
+      ],
+      "ctrl_chatter": 0.7430598373475572,
+      "saturation_pct": 0.0,
+      "ee_rms_error": 0.01668628377490394,
+      "ee_rms_error_mm": 16.686283774903938,
+      "ee_max_error_mm": 36.16487362781538,
+      "unstable": false,
+      "wall_time_s": 0.31297819999963394
+    },
+    "Kp=400": {
+      "steps": 6400,
+      "duration_s": 12.800000000000944,
+      "rms_err": 0.027517007170485414,
+      "rms_err_deg": 1.5766083757000375,
+      "max_err": 0.17119903845153434,
+      "final_err": 0.025154872149380947,
+      "lag_ms": 2.4,
+      "lag_ms_per_joint": [
+        2.0,
+        4.0,
+        4.0,
+        2.0,
+        0.0
+      ],
+      "ctrl_chatter": 8.08895835376756,
+      "saturation_pct": 0.0,
+      "ee_rms_error": 0.006808989764440414,
+      "ee_rms_error_mm": 6.8089897644404145,
+      "ee_max_error_mm": 22.827235981549265,
+      "unstable": false,
+      "wall_time_s": 0.25420779999967635
+    },
+    "Kp=150,Ki=30(限幅20)": {
+      "steps": 6400,
+      "duration_s": 12.800000000000944,
+      "rms_err": 0.005959237844307247,
+      "rms_err_deg": 0.34143917759344405,
+      "max_err": 0.03658936624228637,
+      "final_err": 0.00016439268156456826,
+      "lag_ms": 2.8,
+      "lag_ms_per_joint": [
+        2.0,
+        4.0,
+        4.0,
+        4.0,
+        0.0
+      ],
+      "ctrl_chatter": 0.5866095415255821,
+      "saturation_pct": 0.0,
+      "ee_rms_error": 0.0031346125112397425,
+      "ee_rms_error_mm": 3.1346125112397427,
+      "ee_max_error_mm": 9.615932623276949,
+      "unstable": false,
+      "wall_time_s": 0.27389060000041354
+    },
+    "Kp=150,Kd=0.15": {
+      "steps": 6400,
+      "duration_s": 12.800000000000944,
+      "rms_err": 0.004537992433392167,
+      "rms_err_deg": 0.2600078138956735,
+      "max_err": 0.035254557713739976,
+      "final_err": 5.833113923261823e-05,
+      "lag_ms": 1.6,
+      "lag_ms_per_joint": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        0.0
+      ],
+      "ctrl_chatter": 0.7692507377968362,
+      "saturation_pct": 0.0,
+      "ee_rms_error": 0.0029061347560037963,
+      "ee_rms_error_mm": 2.9061347560037962,
+      "ee_max_error_mm": 9.709167244913605,
+      "unstable": false,
+      "wall_time_s": 0.2752827999997862
+    }
+  },
+  "gain_sets": {
+    "默认 Kp=150": {
+      "Kp": 150.0,
+      "Ki": 0.0,
+      "Kd": 0.01
+    },
+    "Kp=50": {
+      "Kp": 50.0,
+      "Ki": 0.0,
+      "Kd": 0.01
+    },
+    "Kp=400": {
+      "Kp": 400.0,
+      "Ki": 0.0,
+      "Kd": 0.01
+    },
+    "Kp=150,Ki=30(限幅20)": {
+      "Kp": 150.0,
+      "Ki": 30.0,
+      "Kd": 0.01,
+      "integral_limit": 20.0
+    },
+    "Kp=150,Kd=0.15": {
+      "Kp": 150.0,
+      "Ki": 0.0,
+      "Kd": 0.15
+    }
+  },
+  "trajectory": {
+    "count": 16,
+    "width": 0.25,
+    "x_offset": 0.3,
+    "z_offset": 0.25
+  },
+  "pts_per_segment": 20,
+  "hold_steps": 20,
+  "dt": 0.002,
+  "pid_compute_us": 8.778019999999742,
+  "duration_s": 12.8,
+  "ik_free": {
+    "residual_mean_m": 0.001140315798722788,
+    "residual_max_m": 0.0028159997950789792,
+    "violation_max_rad": 1.648764872453162,
+    "violation_points": 13
+  },
+  "ik_limited": {
+    "residual_mean_m": 9.96123308323195e-05,
+    "residual_max_m": 9.995011129247245e-05,
+    "violation_max_rad": 0.0,
+    "mean_iters": 948.5
+  },
+  "ik_residual_mean": 9.96123308323195e-05,
+  "ik_residual_max": 9.995011129247245e-05,
+  "max_joint_step_joint_interp": 0.045833314357565325,
+  "max_joint_step_ee_interp": 0.04534771623537326,
+  "path_deviation_mm": 6.5989145908217175
+}

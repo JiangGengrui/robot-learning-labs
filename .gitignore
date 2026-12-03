@@ -1,0 +1,39 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env_*/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- 训练产物（由脚本重新生成，不入库）----
+logs/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.zip
+!labs/06-arm-motion-control/models/*.zip
+
+# ---- 数据集（体积大，按 README 重新生成）----
+datasets/
+*.zarr/
+
+# ---- 仿真与系统 ----
+MUJOCO_LOG.TXT
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ---- LaTeX 中间产物 ----
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
